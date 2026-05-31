@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Aetheria: World Unbound</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-container">
+        
+        <!-- Header -->
+        <header class="glass-header">
+            <div class="user-profile">
+                <div class="avatar"></div>
+                <div class="user-info">
+                    <span class="username">Nexus_Runner</span>
+                    <span class="level">LVL 12</span>
+                </div>
+            </div>
+            <div class="currency">
+                <span class="icon">✦</span> 1,240
+            </div>
+        </header>
+
+        <!-- Main View: Scanner -->
+        <main id="scanner-view" class="view active">
+            <div class="scanner-container">
+                <div class="radar">
+                    <div class="sweep"></div>
+                    <div class="ring ring-1"></div>
+                    <div class="ring ring-2"></div>
+                    <div class="ring ring-3"></div>
+                    <div class="blip hidden" id="aether-blip"></div>
+                </div>
+                
+                <div class="scan-overlay">
+                    <h1 class="glow-text">Scanning Aether Frequencies...</h1>
+                    <p>Location: Central Library Sector</p>
+                </div>
+                
+                <button id="scan-btn" class="action-btn primary-glow">INITIATE SCAN</button>
+            </div>
+        </main>
+
+        <!-- Main View: Encounter -->
+        <main id="encounter-view" class="view">
+            <div class="encounter-header">
+                <button id="flee-btn" class="icon-btn">←</button>
+                <h2>Aether Detected</h2>
+            </div>
+            
+            <div class="creature-display">
+                <div class="creature-hologram" id="creature-visual">
+                    <!-- Particle effect / image simulation -->
+                    <div class="core-orb"></div>
+                    <div class="orbit ring-x"></div>
+                    <div class="orbit ring-y"></div>
+                </div>
+                <div class="creature-info">
+                    <h3 class="glow-text">Lorekeeper (Entity #892)</h3>
+                    <div class="type-badge">Type: Knowledge / Arcane</div>
+                </div>
+            </div>
+
+            <!-- Chat Interface -->
+            <div class="chat-container">
+                <div class="chat-history" id="chat-history">
+                    <div class="message system">Signal established. Entity is analyzing your intent...</div>
+                    <div class="message aether">Who awakens me from the archives? Speak your purpose.</div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Communicate with the Aether..." autocomplete="off">
+                    <button id="send-btn" class="action-btn mini-btn">SEND</button>
+                </div>
+                <button id="capture-btn" class="action-btn secondary-glow hidden">ATTEMPT SYNCHRONIZATION</button>
+            </div>
+        </main>
+
+        <!-- Navigation Bar -->
+        <nav class="glass-nav">
+            <div class="nav-item active"><span class="nav-icon">👁</span>Scan</div>
+            <div class="nav-item"><span class="nav-icon">🧬</span>Codex</div>
+            <div class="nav-item"><span class="nav-icon">⚔️</span>Arena</div>
+        </nav>
+
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
